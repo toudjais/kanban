@@ -1,0 +1,24 @@
+/* Styles simples pour une carte de tâche */
+.task-card {
+  margin-bottom: 8px;
+  padding: 8px;
+  background-color: #ffffff;
+}
+
+/* Titre en gras */
+.task-title {
+  font-weight: bold;
+  margin: 0 0 4px 0;
+}
+
+/* Description sobre */
+.task-description {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+/* Actions alignées à gauche avec un espace entre elles */
+.task-actions {
+  display: flex;
+  gap: 8px;
+}

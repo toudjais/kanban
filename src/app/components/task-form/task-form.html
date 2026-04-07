@@ -1,0 +1,31 @@
+<div class="form-container">
+
+  <h2>{{ idModif !== null ? 'Modifier une tâche' : 'Nouvelle tâche' }}</h2>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Titre</mat-label>
+    <input matInput [(ngModel)]="title" placeholder="Titre de la tâche" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Description</mat-label>
+    <textarea matInput [(ngModel)]="description" rows="4" placeholder="Description"></textarea>
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Statut</mat-label>
+    <mat-select [(ngModel)]="status">
+      <mat-option value="TODO">A faire</mat-option>
+      <mat-option value="DOING">En cours</mat-option>
+      <mat-option value="DONE">Terminée</mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <div class="form-actions">
+    <button mat-raised-button color="primary" (click)="onSubmit()">
+      {{ idModif !== null ? 'Enregistrer' : 'Créer' }}
+    </button>
+    <button mat-button (click)="onCancel()">Annuler</button>
+  </div>
+
+</div>

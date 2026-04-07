@@ -1,0 +1,10 @@
+<mat-card class="task-card">
+  <mat-card-content>
+    <p class="task-title">{{ task.title }}</p>
+    <p class="task-description">{{ task.description }}</p>
+    <div class="task-actions">
+      <button mat-button color="primary" (click)="onEdit()">Modifier</button>
+      <button mat-button color="warn" (click)="onDelete()">Supprimer</button>
+    </div>
+  </mat-card-content>
+</mat-card>
